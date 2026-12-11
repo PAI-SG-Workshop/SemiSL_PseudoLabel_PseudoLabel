@@ -1,4 +1,4 @@
-2026-11-10 12:15:14  start cls_p05_pseudolabel_vicreg200: method pseudolabel, ratio p05 (205 labeled images, 1340 labeled crops, 26716 unlabeled crops), init /home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 64 unlabeled, device cuda
+2026-11-10 12:15:14  start cls_p05_pseudolabel_vicreg200: method pseudolabel, ratio p05 (205 labeled images, 1340 labeled crops, 26716 unlabeled crops), init ~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 64 unlabeled, device cuda
 2026-11-10 12:15:55  step 1000/10000 loss 0.0079 mask 0.797 lr 0.0297 EMA test top1 0.8609 macro F1 0.8579 (0.7 min)
 2026-11-10 12:16:35  step 2000/10000 loss 0.0044 mask 0.906 lr 0.0289 EMA test top1 0.8742 macro F1 0.8697 (1.3 min)
 2026-11-10 12:17:14  step 3000/10000 loss 0.0017 mask 0.906 lr 0.0275 EMA test top1 0.8801 macro F1 0.8770 (2.0 min)
